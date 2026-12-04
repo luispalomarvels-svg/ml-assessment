@@ -1,0 +1,7 @@
+# Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Trained model binary (reproducible via `python -m src.train`)
+artifacts/model.joblib
